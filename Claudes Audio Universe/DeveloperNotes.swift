@@ -1,6 +1,6 @@
 //
 //  DeveloperNotes.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/23/26.
 //
@@ -13,7 +13,7 @@ import Foundation
 
 enum DeveloperNotes {
     static let mission = """
-    Claude's Audio Universe is a four-tab audio utility: Apple Music playback, \
+    Audio Universe by Claude is a four-tab audio utility: Apple Music playback, \
     voice recording, song identification, and live speech-to-text. Each tab is \
     a single-session tool — nothing is stored, nothing syncs, nothing has \
     history. Users send output to other apps (Notes, Files, Messages, Mail) \

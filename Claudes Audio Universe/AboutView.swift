@@ -1,6 +1,6 @@
 //
 //  AboutView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -36,7 +36,7 @@ struct AboutView: View {
                             .shadow(radius: 4)
                     }
 
-                    Text("Claude's Audio Universe")
+                    Text("Audio Universe")
                         .font(.title)
                         .multilineTextAlignment(.center)
 

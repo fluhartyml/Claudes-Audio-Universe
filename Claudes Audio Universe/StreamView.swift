@@ -1,6 +1,6 @@
 //
 //  StreamView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -63,18 +63,30 @@ struct StreamView: View {
                     .foregroundStyle(.secondary)
                     .padding(.top, 4)
             }
-            resultsList
+            if results.isEmpty && searchText.isEmpty {
+                emptySearchView
+            } else {
+                resultsList
+            }
         }
         .task {
             await observeSubscription()
         }
     }
 
+    private var emptySearchView: some View {
+        ContentUnavailableView(
+            "Find a Song to Stream",
+            systemImage: "music.note.list",
+            description: Text("Enter a song, artist, or genre above to search Apple Music.")
+        )
+    }
+
     private var searchField: some View {
         HStack {
             Image(systemName: "magnifyingglass")
                 .foregroundStyle(.secondary)
-            TextField("Search Apple Music", text: $searchText)
+            TextField("Search by song, artist, or genre", text: $searchText)
                 .textFieldStyle(.plain)
                 .submitLabel(.search)
                 .onSubmit { Task { await runSearch() } }
@@ -160,7 +172,7 @@ struct StreamView: View {
                 .foregroundStyle(.secondary)
             Text("Apple Music access denied")
                 .font(.title2)
-            Text("Open Settings → Claude's Audio Universe → Apple Music to grant access.")
+            Text("Open Settings → Audio Universe by Claude → Apple Music to grant access.")
                 .font(.body)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)

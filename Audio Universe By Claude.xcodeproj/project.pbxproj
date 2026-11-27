@@ -24,18 +24,18 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		C0D998392F9AB222008C36E5 /* Claudes Audio Universe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Claudes Audio Universe.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C0D9984A2F9AB223008C36E5 /* Claudes Audio UniverseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Claudes Audio UniverseTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C0D998542F9AB223008C36E5 /* Claudes Audio UniverseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Claudes Audio UniverseUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0D998392F9AB222008C36E5 /* Audio Universe By Claude.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Audio Universe By Claude.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0D9984A2F9AB223008C36E5 /* Audio Universe By ClaudeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Audio Universe By ClaudeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0D998542F9AB223008C36E5 /* Audio Universe By ClaudeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Audio Universe By ClaudeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		C0D9985C2F9AB223008C36E5 /* Exceptions for "Claudes Audio Universe" folder in "Claudes Audio Universe" target */ = {
+		C0D9985C2F9AB223008C36E5 /* Exceptions for "Claudes Audio Universe" folder in "Audio Universe By Claude" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = C0D998382F9AB222008C36E5 /* Claudes Audio Universe */;
+			target = C0D998382F9AB222008C36E5 /* Audio Universe By Claude */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -43,7 +43,7 @@
 		C0D9983B2F9AB222008C36E5 /* Claudes Audio Universe */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				C0D9985C2F9AB223008C36E5 /* Exceptions for "Claudes Audio Universe" folder in "Claudes Audio Universe" target */,
+				C0D9985C2F9AB223008C36E5 /* Exceptions for "Claudes Audio Universe" folder in "Audio Universe By Claude" target */,
 			);
 			path = "Claudes Audio Universe";
 			sourceTree = "<group>";
@@ -98,9 +98,9 @@
 		C0D9983A2F9AB222008C36E5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C0D998392F9AB222008C36E5 /* Claudes Audio Universe.app */,
-				C0D9984A2F9AB223008C36E5 /* Claudes Audio UniverseTests.xctest */,
-				C0D998542F9AB223008C36E5 /* Claudes Audio UniverseUITests.xctest */,
+				C0D998392F9AB222008C36E5 /* Audio Universe By Claude.app */,
+				C0D9984A2F9AB223008C36E5 /* Audio Universe By ClaudeTests.xctest */,
+				C0D998542F9AB223008C36E5 /* Audio Universe By ClaudeUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C0D998382F9AB222008C36E5 /* Claudes Audio Universe */ = {
+		C0D998382F9AB222008C36E5 /* Audio Universe By Claude */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C0D9985D2F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio Universe" */;
+			buildConfigurationList = C0D9985D2F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By Claude" */;
 			buildPhases = (
 				C0D998352F9AB222008C36E5 /* Sources */,
 				C0D998362F9AB222008C36E5 /* Frameworks */,
@@ -123,16 +123,16 @@
 			fileSystemSynchronizedGroups = (
 				C0D9983B2F9AB222008C36E5 /* Claudes Audio Universe */,
 			);
-			name = "Claudes Audio Universe";
+			name = "Audio Universe By Claude";
 			packageProductDependencies = (
 			);
 			productName = "Claudes Audio Universe";
-			productReference = C0D998392F9AB222008C36E5 /* Claudes Audio Universe.app */;
+			productReference = C0D998392F9AB222008C36E5 /* Audio Universe By Claude.app */;
 			productType = "com.apple.product-type.application";
 		};
-		C0D998492F9AB223008C36E5 /* Claudes Audio UniverseTests */ = {
+		C0D998492F9AB223008C36E5 /* Audio Universe By ClaudeTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C0D998622F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio UniverseTests" */;
+			buildConfigurationList = C0D998622F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By ClaudeTests" */;
 			buildPhases = (
 				C0D998462F9AB223008C36E5 /* Sources */,
 				C0D998472F9AB223008C36E5 /* Frameworks */,
@@ -146,16 +146,16 @@
 			fileSystemSynchronizedGroups = (
 				C0D9984D2F9AB223008C36E5 /* Claudes Audio UniverseTests */,
 			);
-			name = "Claudes Audio UniverseTests";
+			name = "Audio Universe By ClaudeTests";
 			packageProductDependencies = (
 			);
 			productName = "Claudes Audio UniverseTests";
-			productReference = C0D9984A2F9AB223008C36E5 /* Claudes Audio UniverseTests.xctest */;
+			productReference = C0D9984A2F9AB223008C36E5 /* Audio Universe By ClaudeTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		C0D998532F9AB223008C36E5 /* Claudes Audio UniverseUITests */ = {
+		C0D998532F9AB223008C36E5 /* Audio Universe By ClaudeUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C0D998652F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio UniverseUITests" */;
+			buildConfigurationList = C0D998652F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By ClaudeUITests" */;
 			buildPhases = (
 				C0D998502F9AB223008C36E5 /* Sources */,
 				C0D998512F9AB223008C36E5 /* Frameworks */,
@@ -169,11 +169,11 @@
 			fileSystemSynchronizedGroups = (
 				C0D998572F9AB223008C36E5 /* Claudes Audio UniverseUITests */,
 			);
-			name = "Claudes Audio UniverseUITests";
+			name = "Audio Universe By ClaudeUITests";
 			packageProductDependencies = (
 			);
 			productName = "Claudes Audio UniverseUITests";
-			productReference = C0D998542F9AB223008C36E5 /* Claudes Audio UniverseUITests.xctest */;
+			productReference = C0D998542F9AB223008C36E5 /* Audio Universe By ClaudeUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -199,7 +199,7 @@
 					};
 				};
 			};
-			buildConfigurationList = C0D998342F9AB222008C36E5 /* Build configuration list for PBXProject "Claudes Audio Universe" */;
+			buildConfigurationList = C0D998342F9AB222008C36E5 /* Build configuration list for PBXProject "Audio Universe By Claude" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -213,9 +213,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C0D998382F9AB222008C36E5 /* Claudes Audio Universe */,
-				C0D998492F9AB223008C36E5 /* Claudes Audio UniverseTests */,
-				C0D998532F9AB223008C36E5 /* Claudes Audio UniverseUITests */,
+				C0D998382F9AB222008C36E5 /* Audio Universe By Claude */,
+				C0D998492F9AB223008C36E5 /* Audio Universe By ClaudeTests */,
+				C0D998532F9AB223008C36E5 /* Audio Universe By ClaudeUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -271,12 +271,12 @@
 /* Begin PBXTargetDependency section */
 		C0D9984C2F9AB223008C36E5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C0D998382F9AB222008C36E5 /* Claudes Audio Universe */;
+			target = C0D998382F9AB222008C36E5 /* Audio Universe By Claude */;
 			targetProxy = C0D9984B2F9AB223008C36E5 /* PBXContainerItemProxy */;
 		};
 		C0D998562F9AB223008C36E5 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = C0D998382F9AB222008C36E5 /* Claudes Audio Universe */;
+			target = C0D998382F9AB222008C36E5 /* Audio Universe By Claude */;
 			targetProxy = C0D998552F9AB223008C36E5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -288,7 +288,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = 3X3F6UJ44H;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -335,7 +335,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_TEAM = 3X3F6UJ44H;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -513,7 +513,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Claudes Audio Universe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Claudes Audio Universe";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Audio Universe By Claude.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Audio Universe By Claude";
 			};
 			name = Debug;
 		};
@@ -538,7 +538,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Claudes Audio Universe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Claudes Audio Universe";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Audio Universe By Claude.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Audio Universe By Claude";
 			};
 			name = Release;
 		};
@@ -593,7 +593,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C0D998342F9AB222008C36E5 /* Build configuration list for PBXProject "Claudes Audio Universe" */ = {
+		C0D998342F9AB222008C36E5 /* Build configuration list for PBXProject "Audio Universe By Claude" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C0D998602F9AB223008C36E5 /* Debug */,
@@ -602,7 +602,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C0D9985D2F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio Universe" */ = {
+		C0D9985D2F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By Claude" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C0D9985E2F9AB223008C36E5 /* Debug */,
@@ -611,7 +611,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C0D998622F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio UniverseTests" */ = {
+		C0D998622F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By ClaudeTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C0D998632F9AB223008C36E5 /* Debug */,
@@ -620,7 +620,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C0D998652F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Claudes Audio UniverseUITests" */ = {
+		C0D998652F9AB223008C36E5 /* Build configuration list for PBXNativeTarget "Audio Universe By ClaudeUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C0D998662F9AB223008C36E5 /* Debug */,

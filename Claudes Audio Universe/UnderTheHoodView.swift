@@ -1,6 +1,6 @@
 //
 //  UnderTheHoodView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //

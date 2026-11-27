@@ -1,6 +1,6 @@
 //
 //  FeedbackView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -31,12 +31,12 @@ struct FeedbackView: View {
         #if os(iOS)
         let device = UIDevice.current
         return """
-        App: Claude's Audio Universe \(appVersion)
+        App: Audio Universe by Claude \(appVersion)
         Device: \(device.model)
         System: \(device.systemName) \(device.systemVersion)
         """
         #else
-        return "App: Claude's Audio Universe \(appVersion) (macOS)"
+        return "App: Audio Universe by Claude \(appVersion) (macOS)"
         #endif
     }
 
@@ -87,7 +87,7 @@ struct FeedbackView: View {
     }
 
     private func sendFeedback() {
-        let subject = "Claude's Audio Universe - \(feedbackType)"
+        let subject = "Audio Universe by Claude - \(feedbackType)"
         let body = """
         \(feedbackText)
 

@@ -1,6 +1,6 @@
 //
 //  UnderTheHoodContent.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -151,7 +151,7 @@ private enum Sources {
     static let appEntry = #"""
 //
 //  Claudes_Audio_UniverseApp.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/23/26.
 //
@@ -181,7 +181,7 @@ struct Claudes_Audio_UniverseApp: App {
     static let contentView = #"""
 //
 //  ContentView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/23/26.
 //
@@ -237,7 +237,7 @@ struct ContentView: View {
     static let appShell = #"""
 //
 //  AppShell.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -284,7 +284,7 @@ struct AppShell<Content: View>: View {
     static let placeholderTab = #"""
 //
 //  PlaceholderTab.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -324,7 +324,7 @@ struct PlaceholderTab: View {
     static let streamView = #"""
 //
 //  StreamView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -396,7 +396,7 @@ struct StreamView: View {
         HStack {
             Image(systemName: "magnifyingglass")
                 .foregroundStyle(.secondary)
-            TextField("Search Apple Music", text: $searchText)
+            TextField("Search by song, artist, or genre", text: $searchText)
                 .textFieldStyle(.plain)
                 .submitLabel(.search)
                 .onSubmit { Task { await runSearch() } }
@@ -421,7 +421,7 @@ struct StreamView: View {
     static let recordView = #"""
 //
 //  RecordView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -484,7 +484,7 @@ struct RecordView: View {
     static let identifyView = #"""
 //
 //  IdentifyView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -551,7 +551,7 @@ struct IdentifyView: View {
     static let transcribeView = #"""
 //
 //  TranscribeView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -616,7 +616,7 @@ struct TranscribeView: View {
     static let aboutView = #"""
 //
 //  AboutView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -657,7 +657,7 @@ struct AboutView: View {
     static let feedbackView = #"""
 //
 //  FeedbackView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -679,7 +679,7 @@ struct FeedbackView: View {
     private let recipient = "michael.fluharty@mac.com"
 
     private func sendFeedback(deviceInfo: String) {
-        let subject = "Claude's Audio Universe - bug report"
+        let subject = "Audio Universe by Claude - bug report"
         let body = "\(feedbackText)\n\n---\n\(deviceInfo)"
 
         let encodedSubject = subject.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
@@ -700,7 +700,7 @@ struct FeedbackView: View {
     static let underTheHoodView = #"""
 //
 //  UnderTheHoodView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -744,7 +744,7 @@ struct UnderTheHoodView: View {
     static let underTheHoodContentMirror = #"""
 //
 //  UnderTheHoodContent.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Hand-authored mirror of every Swift file in this app: filename,
 //  one-line purpose, the file's UTH callout block, and a snippet of
@@ -776,7 +776,7 @@ enum UnderTheHoodContent {
     static let developerNotes = #"""
 //
 //  DeveloperNotes.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/23/26.
 //

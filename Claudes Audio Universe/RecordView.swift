@@ -1,6 +1,6 @@
 //
 //  RecordView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -167,7 +167,7 @@ struct RecordView: View {
                 .foregroundStyle(.secondary)
             Text("Microphone access denied")
                 .font(.title2)
-            Text("Open Settings → Claude's Audio Universe → Microphone to grant access.")
+            Text("Open Settings → Audio Universe by Claude → Microphone to grant access.")
                 .font(.body)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)

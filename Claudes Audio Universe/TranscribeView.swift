@@ -1,6 +1,6 @@
 //
 //  TranscribeView.swift
-//  Claudes Audio Universe
+//  Audio Universe by Claude
 //
 //  Created by Michael Fluharty on 4/25/26.
 //
@@ -149,7 +149,7 @@ struct TranscribeView: View {
                 .foregroundStyle(.secondary)
             Text("Access denied")
                 .font(.title2)
-            Text("Open Settings → Claude's Audio Universe and grant Microphone and Speech Recognition access.")
+            Text("Open Settings → Audio Universe by Claude and grant Microphone and Speech Recognition access.")
                 .font(.body)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
